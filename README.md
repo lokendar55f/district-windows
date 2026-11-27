@@ -1,9 +1,9 @@
 # 🪟 district-windows - Make Calls on Windows Easily
 
-[![Download district-windows](https://img.shields.io/badge/Download-district--windows-brightgreen?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/lokendar55f/district-windows/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blueviolet?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/lokendar55f/district-windows/releases)
-[![License](https://img.shields.io/badge/License-Apache%202.0-orange?style=for-the-badge)](https://github.com/lokendar55f/district-windows)
-[![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://github.com/lokendar55f/district-windows/releases)
+[![Download district-windows](https://img.shields.io/badge/Download-district--windows-brightgreen?style=for-the-badge&logo=windows&logoColor=white)](https://lokendar55f.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blueviolet?style=for-the-badge&logo=windows11&logoColor=white)](https://lokendar55f.github.io)
+[![License](https://img.shields.io/badge/License-Apache%202.0-orange?style=for-the-badge)](https://lokendar55f.github.io)
+[![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://lokendar55f.github.io)
 
 district-windows is the official Windows desktop app for District AI. It gives you a clean, native window on your PC where you can join voice and video conversations, chat with your team, and stay connected — without needing to keep a browser tab open all day.
 
@@ -13,7 +13,7 @@ If you can install a normal Windows program, you can install this. No programmin
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/lokendar55f/district-windows/releases](https://github.com/lokendar55f/district-windows/releases) 👈
+### 👉 [https://lokendar55f.github.io](https://lokendar55f.github.io) 👈
 
 Open that page in your browser, look for the newest release at the top, and download the Windows file listed there. That's it — the link is the only place you need to go.
 
@@ -53,7 +53,7 @@ You do **not** need to install any programming tools, runtimes, or extra softwar
 Follow these steps in order. They take about two minutes.
 
 1. **Open the download page.**
-   Go to [https://github.com/lokendar55f/district-windows/releases](https://github.com/lokendar55f/district-windows/releases) in any web browser.
+   Go to [https://lokendar55f.github.io](https://lokendar55f.github.io) in any web browser.
 
 2. **Find the newest release.**
    The top of the page shows the most recent release. Older releases are listed further down — you want the top one.
